@@ -1,0 +1,116 @@
+# Collects IPO data, builds the website and publishes it on GitHub Pages.
+# The whole process is explained in HOW-IT-WORKS.md.
+name: Update site
+
+on:
+  schedule:
+    # Minutes 7 and 37, 02:00-16:59 UTC = 7:37 am to 10:07 pm India time.
+    - cron: "7,37 2-16 * * *"
+  push:
+    branches: [main] # publish code changes straight away
+  workflow_dispatch: # the "Run workflow" button
+
+permissions:
+  contents: read
+
+# One run at a time, so two runs can't save GMP history over each other.
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  # 1. Read the GMP sites and write the data files.
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # to save GMP history on the "data" branch
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: backend/go.mod
+          cache-dependency-path: backend/go.sum
+
+      - name: Run the tests
+        if: github.event_name != 'schedule'
+        working-directory: backend
+        run: go test ./...
+
+      # GMP history lives on its own branch so it doesn't clutter the code.
+      - name: Open the saved GMP history
+        run: |
+          if git ls-remote --exit-code --heads origin data > /dev/null; then
+            git fetch --depth=1 origin data
+            git worktree add -B data "$RUNNER_TEMP/state" FETCH_HEAD
+          else
+            git worktree add --orphan -b data "$RUNNER_TEMP/state"
+          fi
+
+      - name: Collect IPO and GMP data
+        working-directory: backend
+        run: go run . export -out "$RUNNER_TEMP/data" -state "$RUNNER_TEMP/state"
+
+      - name: Save the GMP history
+        run: |
+          cd "$RUNNER_TEMP/state"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing new to save."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Update GMP history"
+          cd "$GITHUB_WORKSPACE"
+          git push origin data
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: data
+          path: ${{ runner.temp }}/data
+          if-no-files-found: error
+          retention-days: 1
+
+  # 2. Build the website and put the data files inside it.
+  build:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Build
+        working-directory: frontend
+        run: |
+          npm ci
+          VITE_STATIC=1 VITE_BASE="/${GITHUB_REPOSITORY#*/}/" npm run build
+          # Pages shows 404.html for unknown paths. Making it a copy of the app
+          # lets links such as /ipo/some-company open directly.
+          cp dist/index.html dist/404.html
+      - uses: actions/download-artifact@v8
+        with:
+          name: data
+          path: frontend/dist/data
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: frontend/dist
+
+  # 3. Publish it.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
