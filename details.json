@@ -1,0 +1,720 @@
+{
+ "aditya-creative-ornaments": {
+  "detail": {
+   "Registrar": "Integrated Registry Management Services Pvt Ltd",
+   "LeadManagers": [
+    "SVK Finvalue Advisors Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 55.08,
+   "OFS": 0,
+   "RetailPct": 55.96,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 58,
+     "profitCr": 2.53,
+     "assetsCr": 12.15
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 70.57,
+     "profitCr": 8,
+     "assetsCr": 32.71
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 156.61,
+     "profitCr": 12.66,
+     "assetsCr": 67.87
+    }
+   ]
+  },
+  "at": "2026-12-10T19:55:57.505365+05:30"
+ },
+ "atomberg-technologies": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "Avendus Capital Pvt Ltd",
+    "ICICI Securities Ltd",
+    "IIFL Capital Services Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 425,
+   "OFS": 904.57,
+   "RetailPct": 10,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 825.93,
+     "profitCr": -199.08,
+     "assetsCr": 844.97
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 1000.65,
+     "profitCr": -117.41,
+     "assetsCr": 951.12
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 1324.03,
+     "profitCr": -148.88,
+     "assetsCr": 1194.64
+    }
+   ]
+  },
+  "at": "2026-12-10T19:56:11.129949+05:30"
+ },
+ "cloud-interiors": {
+  "detail": {
+   "Registrar": "Bigshare Services Pvt Ltd",
+   "LeadManagers": [
+    "Axis Capital Ltd"
+   ],
+   "FaceValue": 5,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 36.43,
+   "OFS": 6.6,
+   "RetailPct": 74.01,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 28.28,
+     "profitCr": 10.88,
+     "assetsCr": 21.21
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 33,
+     "profitCr": 33.02,
+     "assetsCr": 31.38
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 51.19,
+     "profitCr": 8.49,
+     "assetsCr": 63.62
+    }
+   ]
+  },
+  "at": "2026-12-10T19:51:08.453206+05:30"
+ },
+ "govindah-nutrition": {
+  "detail": {
+   "Registrar": "Bigshare Services Pvt Ltd",
+   "LeadManagers": [
+    "Corpwis Advisors Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 72.08,
+   "OFS": 0,
+   "RetailPct": 73.85,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 139.57,
+     "profitCr": 3.27,
+     "assetsCr": 64.63
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 177.2,
+     "profitCr": 8.01,
+     "assetsCr": 88.29
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 225.37,
+     "profitCr": 12.21,
+     "assetsCr": 109.51
+    }
+   ]
+  },
+  "at": "2026-12-10T19:56:08.92172+05:30"
+ },
+ "gujarat-victory-forging": {
+  "detail": {
+   "Registrar": "KFin Technologies Limited",
+   "LeadManagers": [
+    "Monarch Networth Capital Ltd",
+    "Nirbhay Capital Services Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 98.8,
+   "OFS": 182.4,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 515.46,
+     "profitCr": 9.31,
+     "assetsCr": 181.27
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 614.11,
+     "profitCr": 20.38,
+     "assetsCr": 251.36
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 834.1,
+     "profitCr": 49.92,
+     "assetsCr": 322.31
+    }
+   ]
+  },
+  "at": "2026-12-10T19:51:16.317945+05:30"
+ },
+ "incred-holdings": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "IIFL Capital Services Ltd",
+    "InCred Capital Wealth Portfolio Managers Pvt Ltd",
+    "Kotak Mahindra Capital Company Ltd",
+    "Nomura Financial Advisory And Securities (India) Pvt Ltd",
+    "Ubs Securities India Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 750,
+   "OFS": 744.05,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 1296.13,
+     "profitCr": 309.04,
+     "assetsCr": 8767.62
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 1893.77,
+     "profitCr": 373.15,
+     "assetsCr": 12500.53
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 2572.72,
+     "profitCr": 415.73,
+     "assetsCr": 15720.14
+    }
+   ]
+  },
+  "at": "2026-12-10T19:55:59.689262+05:30"
+ },
+ "integris-medtech": {
+  "detail": {
+   "Registrar": "KFin Technologies Limited",
+   "LeadManagers": [
+    "Axis Capital Ltd",
+    "Citigroup Global Markets India Pvt Ltd",
+    "ICICI Securities Ltd",
+    "Iifl Securities Ltd"
+   ],
+   "FaceValue": 1,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 600,
+   "OFS": 512.6,
+   "RetailPct": 10,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 1582.26,
+     "profitCr": -4.88,
+     "assetsCr": 2989.2
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 1959.58,
+     "profitCr": 70.68,
+     "assetsCr": 3641.34
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 2656.76,
+     "profitCr": 291.65,
+     "assetsCr": 4196.89
+    }
+   ]
+  },
+  "at": "2026-12-10T19:51:21.479779+05:30"
+ },
+ "lalbaba-engineering": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "IIFL Capital Services Ltd",
+    "Motilal Oswal Investment Advisors Ltd",
+    "Nuvama Wealth Management Ltd"
+   ],
+   "FaceValue": 5,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 680,
+   "OFS": 287,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 600.44,
+     "profitCr": 26.61,
+     "assetsCr": 435.66
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 773.45,
+     "profitCr": 42.44,
+     "assetsCr": 586.96
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 1097.95,
+     "profitCr": 71.36,
+     "assetsCr": 771.54
+    }
+   ]
+  },
+  "at": "2026-12-10T19:56:04.123566+05:30"
+ },
+ "mehta-hitech": {
+  "detail": {
+   "Registrar": "KFin Technologies Limited",
+   "LeadManagers": [
+    "Beeline Capital Advisors Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 153.5,
+   "OFS": 0,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 195.58,
+     "profitCr": 6.61,
+     "assetsCr": 111.88
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 257.52,
+     "profitCr": 18.53,
+     "assetsCr": 141.95
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 330.27,
+     "profitCr": 11.98,
+     "assetsCr": 199.9
+    }
+   ]
+  },
+  "at": "2026-12-10T19:51:05.818422+05:30"
+ },
+ "milestone-gears": {
+  "detail": {
+   "Registrar": "KFin Technologies Limited",
+   "LeadManagers": [
+    "Axis Capital Ltd",
+    "JM Financial Ltd",
+    "Motilal Oswal Investment Advisors Ltd"
+   ],
+   "FaceValue": 2,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 800,
+   "OFS": 175,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 535.99,
+     "profitCr": 6.72,
+     "assetsCr": 521.61
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 546.89,
+     "profitCr": 22.06,
+     "assetsCr": 617.67
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 734.14,
+     "profitCr": 33.51,
+     "assetsCr": 787.87
+    }
+   ]
+  },
+  "at": "2026-12-10T19:51:03.751029+05:30"
+ },
+ "mother-agri-food": {
+  "detail": {
+   "Registrar": "Purva Sharegistry India Pvt Ltd",
+   "LeadManagers": [
+    "Finshore Management Services Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 26.57,
+   "OFS": 0,
+   "RetailPct": 35.15,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 87.81,
+     "profitCr": 4.51,
+     "assetsCr": 24.32
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 127.68,
+     "profitCr": 5.87,
+     "assetsCr": 30.37
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 154.23,
+     "profitCr": 7.11,
+     "assetsCr": 42.14
+    }
+   ]
+  },
+  "at": "2026-12-10T19:56:13.507607+05:30"
+ },
+ "oyo": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "Axis Capital Ltd",
+    "Citigroup Global Markets India Pvt Ltd",
+    "Goldman Sachs (India) Securities Pvt Ltd",
+    "ICICI Securities Ltd",
+    "InCred Capital Wealth Portfolio Managers Pvt Ltd",
+    "Intensive Fiscal Services Pvt Ltd",
+    "JM Financial Ltd",
+    "SBI Capital Markets Ltd"
+   ],
+   "FaceValue": 1,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 3350,
+   "OFS": 0,
+   "RetailPct": 10,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 5541.59,
+     "profitCr": 229.58,
+     "assetsCr": 6443.47
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 6325.89,
+     "profitCr": 244.82,
+     "assetsCr": 16695.32
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 9697.93,
+     "profitCr": 994.18,
+     "assetsCr": 20019.9
+    }
+   ]
+  },
+  "at": "2026-12-10T19:56:06.58805+05:30"
+ },
+ "shree-balajee-tapes-packaging": {
+  "detail": {
+   "Registrar": "MAS Services Ltd",
+   "LeadManagers": [
+    "Credora Partners Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 16.54,
+   "OFS": 0,
+   "RetailPct": 50,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 8.29,
+     "profitCr": 0.79,
+     "assetsCr": 7.83
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 11.62,
+     "profitCr": 1.29,
+     "assetsCr": 8.22
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 14.17,
+     "profitCr": 2.8,
+     "assetsCr": 13.68
+    }
+   ]
+  },
+  "at": "2026-12-10T19:51:23.820991+05:30"
+ },
+ "shreyas-fabtech": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "Gretex Corporate Services Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 40.4,
+   "OFS": 0,
+   "RetailPct": 35.1,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 35.63,
+     "profitCr": 4.91,
+     "assetsCr": 29.59
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 77.44,
+     "profitCr": 9.2,
+     "assetsCr": 40.6
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 67.04,
+     "profitCr": 13.08,
+     "assetsCr": 67.64
+    }
+   ]
+  },
+  "at": "2026-12-10T19:51:11.10956+05:30"
+ },
+ "sobo-films-holdings": {
+  "detail": {
+   "Registrar": "Bigshare Services Pvt Ltd",
+   "LeadManagers": [
+    "Comfort Securities Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 26.39,
+   "OFS": 0,
+   "RetailPct": 50.1,
+   "Financials": [
+    {
+     "year": "FY25",
+     "revenueCr": 68.83,
+     "profitCr": 4.27,
+     "assetsCr": 30.26
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 22.35,
+     "profitCr": 2,
+     "assetsCr": 37.19
+    }
+   ]
+  },
+  "at": "2026-12-10T19:55:52.755143+05:30"
+ },
+ "social-worth-technologies": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "Axis Capital Ltd",
+    "Dam Capital Advisors Ltd",
+    "JM Financial Ltd",
+    "Kotak Mahindra Capital Company Ltd"
+   ],
+   "FaceValue": 5,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 750.42,
+   "OFS": 668.39,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 780.09,
+     "profitCr": 101.25,
+     "assetsCr": 2625.77
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 1224.86,
+     "profitCr": 113.73,
+     "assetsCr": 3769.36
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 1601.47,
+     "profitCr": 257.47,
+     "assetsCr": 6080.74
+    }
+   ]
+  },
+  "at": "2026-12-10T19:56:02.058842+05:30"
+ },
+ "tmc-transformers-india": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "Anand Rathi Advisors Ltd",
+    "Intensive Fiscal Services Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 549.79,
+   "OFS": 0,
+   "RetailPct": 10,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 248,
+     "profitCr": 15.1,
+     "assetsCr": 94.52
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 273.16,
+     "profitCr": 46.65,
+     "assetsCr": 172.12
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 419.65,
+     "profitCr": 95.71,
+     "assetsCr": 395.2
+    }
+   ]
+  },
+  "at": "2026-12-10T19:51:18.98275+05:30"
+ },
+ "travelstack-tech": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "IIFL Capital Services Ltd",
+    "Motilal Oswal Investment Advisors Ltd",
+    "Nuvama Wealth Management Ltd"
+   ],
+   "FaceValue": 1,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 200,
+   "OFS": 462.65,
+   "RetailPct": 10,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 559.08,
+     "profitCr": -114.07,
+     "assetsCr": 199.09
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 725.22,
+     "profitCr": -6.27,
+     "assetsCr": 220.79
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 975.07,
+     "profitCr": 43.16,
+     "assetsCr": 322.23
+    }
+   ]
+  },
+  "at": "2026-12-10T19:51:26.384227+05:30"
+ },
+ "veritas-finance": {
+  "detail": {
+   "Registrar": "KFin Technologies Limited",
+   "LeadManagers": [
+    "ICICI Securities Ltd",
+    "IIFL Capital Services Ltd",
+    "JM Financial Ltd",
+    "SBI Capital Markets Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 900,
+   "OFS": 283.57,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY25",
+     "revenueCr": 1557.4,
+     "profitCr": 295.11,
+     "assetsCr": 8515.63
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 1848.6,
+     "profitCr": 330.4,
+     "assetsCr": 10633.65
+    }
+   ]
+  },
+  "at": "2026-12-10T19:55:55.129045+05:30"
+ },
+ "yogiraj-powertech": {
+  "detail": {
+   "Registrar": "Integrated Registry Management Services Pvt Ltd",
+   "LeadManagers": [
+    "Finshore Management Services Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 52.73,
+   "OFS": 0,
+   "RetailPct": 50,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 86.9,
+     "profitCr": 2.67,
+     "assetsCr": 86.59
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 92.37,
+     "profitCr": 8.07,
+     "assetsCr": 90.39
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 96.87,
+     "profitCr": 11.41,
+     "assetsCr": 132.33
+    }
+   ]
+  },
+  "at": "2026-12-10T19:51:13.844597+05:30"
+ }
+}
