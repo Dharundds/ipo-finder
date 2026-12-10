@@ -3,6 +3,7 @@ import { NavLink, Route, Routes } from "react-router-dom";
 import Home from "./pages/Home";
 import Detail from "./pages/Detail";
 import Watchlist from "./pages/Watchlist";
+import Allotment from "./pages/Allotment";
 import Accuracy from "./pages/Accuracy";
 import { pruneWatch, useWatchlist } from "./lib/watchlist";
 import { listIPOs } from "./lib/api";
@@ -37,12 +38,12 @@ export default function App() {
   // Same rule as the My IPOs page: starred IPOs we have data for, plus every application.
   const mine = known === null ? 0 : new Set([...watch.filter((id) => known.has(id)), ...Object.keys(apps)]).size;
   const nav = ({ isActive }: { isActive: boolean }) =>
-    `rounded-lg px-3 py-1.5 text-sm font-medium ${isActive ? "bg-slate-900 text-white" : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"}`;
+    `whitespace-nowrap rounded-lg px-2.5 py-1.5 sm:px-3 text-sm font-medium ${isActive ? "bg-slate-900 text-white" : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"}`;
 
   return (
     <div className="flex min-h-screen flex-col">
       <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/85 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
+        <div className="mx-auto flex max-w-6xl flex-col items-start gap-2 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
           <NavLink to="/" className="flex items-center gap-2 font-semibold">
             <span className="flex size-8 items-center justify-center rounded-lg bg-emerald-600 text-white">
               <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round">
@@ -52,9 +53,12 @@ export default function App() {
             IPO Finder
             <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-semibold text-slate-500">INDIA</span>
           </NavLink>
-          <nav className="flex items-center gap-1">
+          <nav className="-mx-1 flex max-w-full items-center gap-1 overflow-x-auto">
             <NavLink to="/" end className={nav}>
               IPOs
+            </NavLink>
+            <NavLink to="/allotment" className={nav}>
+              Allotment
             </NavLink>
             <NavLink to="/gmp-accuracy" className={nav}>
               GMP accuracy
@@ -71,6 +75,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/ipo/:id" element={<Detail />} />
           <Route path="/watchlist" element={<Watchlist />} />
+          <Route path="/allotment" element={<Allotment />} />
           <Route path="/gmp-accuracy" element={<Accuracy />} />
           <Route path="*" element={<p className="py-20 text-center text-slate-500">Page not found.</p>} />
         </Routes>

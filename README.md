@@ -56,6 +56,8 @@ matching IPOs get a "meets your target" badge everywhere.
 
 The registrar sites (and BSE/NSE) need PAN or application number plus a CAPTCHA, so the portal links to them rather than checking for users. `backend/ipo/allotment.go` maps each registrar's name to its allotment page; BSE and NSE are always offered too. "My applications" (applied / allotted / not allotted, lots) is stored only in the browser and drives the "Today for your IPOs" reminders.
 
+The **Allotment** page (`/allotment`) copies the user's PAN to the clipboard and opens the registrar's page, where they paste it and fill in the CAPTCHA themselves. The PAN lives only in this browser's localStorage (or in memory, if "Remember" is off). It is never put in a URL or request, and is only copied for the sites listed in `frontend/src/lib/pan.ts`. The built site's Content-Security-Policy limits requests to its own address.
+
 ## GMP accuracy
 
 `GET /api/gmp-accuracy` compares the listing-day GMP with the actual listing gain for recently listed IPOs.

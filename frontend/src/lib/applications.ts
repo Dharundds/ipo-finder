@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from "react";
 
 // "My applications": what the user says they applied for and the result.
-// Stored only in this browser. We never ask for PAN or application numbers.
+// Stored only in this browser.
 export type Outcome = "applied" | "allotted" | "not_allotted";
 
 export interface Application {

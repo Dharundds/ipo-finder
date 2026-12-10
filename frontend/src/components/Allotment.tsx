@@ -3,11 +3,16 @@ import type { IPO } from "../lib/api";
 import { setApplication, useApplications, type Outcome } from "../lib/applications";
 import { date, daysFromToday, relative } from "../lib/format";
 import { Card } from "./ui";
+import { CheckLink } from "./Pan";
+
+export function isAllotmentOut(ipo: IPO) {
+  const n = daysFromToday(ipo.allotmentDate);
+  return ipo.allotmentOut || ipo.status === "listed" || (n !== null && n < 0);
+}
 
 export function AllotmentCard({ ipo }: { ipo: IPO }) {
   const links = ipo.allotmentLinks ?? [];
-  const n = daysFromToday(ipo.allotmentDate);
-  const out = ipo.allotmentOut || ipo.status === "listed" || (n !== null && n < 0);
+  const out = isAllotmentOut(ipo);
   return (
     <Card>
       <div className="flex items-start justify-between gap-2">
@@ -22,7 +27,7 @@ export function AllotmentCard({ ipo }: { ipo: IPO }) {
       </div>
       <p className="mt-1 text-sm text-slate-600">
         {out
-          ? "Check your status on the registrar's site or the exchange. You'll need your PAN or application number, and to fill a CAPTCHA."
+          ? "Check your status on the registrar's site or the exchange. We'll copy your PAN so you can paste it there, then fill in the CAPTCHA."
           : `Basis of allotment is expected ${relative(ipo.allotmentDate) || "after bidding closes"}. The links below work once it's out.`}
       </p>
       {ipo.registrar && (
@@ -32,18 +37,16 @@ export function AllotmentCard({ ipo }: { ipo: IPO }) {
       )}
       <div className="mt-3 flex flex-col gap-2">
         {links.map((l, i) => (
-          <a
+          <CheckLink
             key={l.url}
-            href={l.url}
-            target="_blank"
-            rel="noopener noreferrer"
+            link={l}
             className={`flex items-center justify-between rounded-lg border px-3 py-2 text-sm font-medium ${
               i === 0 && out ? "border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100" : "border-slate-200 hover:bg-slate-50"
             }`}
           >
             {l.name}
             <span aria-hidden className="text-slate-400">↗</span>
-          </a>
+          </CheckLink>
         ))}
       </div>
       {!ipo.detailLoaded && !ipo.registrar && <p className="mt-2 text-xs text-slate-500">Registrar not known yet, so the exchange pages are shown.</p>}
@@ -58,7 +61,7 @@ const outcomes: { key: Outcome; label: string }[] = [
   { key: "not_allotted", label: "Not allotted" },
 ];
 
-function MyApplication({ ipo }: { ipo: IPO }) {
+export function MyApplication({ ipo }: { ipo: IPO }) {
   const apps = useApplications();
   const app = apps[ipo.id];
   const [lots, setLots] = useState(app?.lots ?? ipo.minLots);
@@ -67,7 +70,7 @@ function MyApplication({ ipo }: { ipo: IPO }) {
   return (
     <div className="mt-4 border-t border-slate-100 pt-4">
       <div className="text-sm font-medium">My application</div>
-      <p className="text-xs text-slate-500">Saved only in this browser. We never ask for your PAN.</p>
+      <p className="text-xs text-slate-500">Saved only in this browser.</p>
       <div className="mt-2 flex flex-wrap items-center gap-2">
         {outcomes.map((o) => (
           <button
