@@ -34,6 +34,78 @@
   },
   "at": "2026-12-10T19:55:57.505365+05:30"
  },
+ "anjali-labtech": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "Axis Capital Ltd",
+    "IIFL Capital Services Ltd"
+   ],
+   "FaceValue": 5,
+   "MinLots": 0,
+   "MaxRetailLots": 0,
+   "FreshCr": 925,
+   "OFS": 300,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 227.86,
+     "profitCr": 90.06,
+     "assetsCr": 316.45
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 478.48,
+     "profitCr": 146.79,
+     "assetsCr": 580.04
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 624.39,
+     "profitCr": 200.92,
+     "assetsCr": 980.31
+    }
+   ]
+  },
+  "at": "2026-12-11T07:16:02.776828718Z"
+ },
+ "appl-containers": {
+  "detail": {
+   "Registrar": "Bigshare Services Pvt Ltd",
+   "LeadManagers": [
+    "Cumulative Capital Pvt Ltd",
+    "Shannon Advisors Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 0,
+   "MaxRetailLots": 0,
+   "FreshCr": 100.74,
+   "OFS": 205.98,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 244.77,
+     "profitCr": 26.19,
+     "assetsCr": 96.59
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 328.94,
+     "profitCr": 51.92,
+     "assetsCr": 135.02
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 121.23,
+     "profitCr": 15.74,
+     "assetsCr": 134.85
+    }
+   ]
+  },
+  "at": "2026-12-11T07:15:59.309876348Z"
+ },
  "atomberg-technologies": {
   "detail": {
    "Registrar": "MUFG Intime India Pvt Ltd",
@@ -510,6 +582,41 @@
   },
   "at": "2026-12-10T19:51:11.10956+05:30"
  },
+ "sillverton-industries": {
+  "detail": {
+   "Registrar": "Bigshare Services Pvt Ltd",
+   "LeadManagers": [
+    "Pantomath Capital Advisors Pvt Ltd"
+   ],
+   "FaceValue": 5,
+   "MinLots": 0,
+   "MaxRetailLots": 0,
+   "FreshCr": 255.8,
+   "OFS": 169.2,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 890.09,
+     "profitCr": 88.62,
+     "assetsCr": 642.42
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 1008.27,
+     "profitCr": 103.81,
+     "assetsCr": 786.08
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 1048.4,
+     "profitCr": 101.57,
+     "assetsCr": 1227
+    }
+   ]
+  },
+  "at": "2026-12-11T07:15:53.825762405Z"
+ },
  "sobo-films-holdings": {
   "detail": {
    "Registrar": "Bigshare Services Pvt Ltd",
@@ -576,6 +683,45 @@
    ]
   },
   "at": "2026-12-10T19:56:02.058842+05:30"
+ },
+ "svatantra-microfin": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "Avendus Capital Pvt Ltd",
+    "Axis Capital Ltd",
+    "IIFL Capital Services Ltd",
+    "Kotak Mahindra Capital Company Ltd",
+    "SBI Capital Markets Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 0,
+   "MaxRetailLots": 0,
+   "FreshCr": 1366.21,
+   "OFS": 750,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 2465.2,
+     "profitCr": 345.14,
+     "assetsCr": 15681.68
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 3494.01,
+     "profitCr": 445.38,
+     "assetsCr": 15933.83
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 4188.84,
+     "profitCr": 649.4,
+     "assetsCr": 23837.38
+    }
+   ]
+  },
+  "at": "2026-12-11T07:15:57.233986728Z"
  },
  "tmc-transformers-india": {
   "detail": {
