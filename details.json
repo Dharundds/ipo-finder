@@ -68,7 +68,7 @@
     }
    ]
   },
-  "at": "2026-12-11T07:16:02.776828718Z"
+  "at": "2026-12-12T16:44:23.374926011Z"
  },
  "appl-containers": {
   "detail": {
@@ -176,7 +176,7 @@
     }
    ]
   },
-  "at": "2026-12-10T19:51:08.453206+05:30"
+  "at": "2026-12-12T16:44:36.045309795Z"
  },
  "govindah-nutrition": {
   "detail": {
@@ -247,7 +247,7 @@
     }
    ]
   },
-  "at": "2026-12-10T19:51:16.317945+05:30"
+  "at": "2026-12-12T16:44:32.898227922Z"
  },
  "hotel-polo-towers": {
   "detail": {
@@ -469,7 +469,7 @@
     }
    ]
   },
-  "at": "2026-12-10T19:51:03.751029+05:30"
+  "at": "2026-12-12T16:44:29.694125743Z"
  },
  "mother-agri-food": {
   "detail": {
@@ -504,7 +504,7 @@
     }
    ]
   },
-  "at": "2026-12-10T19:56:13.507607+05:30"
+  "at": "2026-12-12T16:44:26.569188551Z"
  },
  "ndr-invit-trust-invit": {
   "detail": {
@@ -647,7 +647,7 @@
     }
    ]
   },
-  "at": "2026-12-10T19:51:11.10956+05:30"
+  "at": "2026-12-12T16:44:39.238610588Z"
  },
  "sillverton-industries": {
   "detail": {
@@ -863,6 +863,42 @@
   },
   "at": "2026-12-10T19:51:26.384227+05:30"
  },
+ "ujin-pharma": {
+  "detail": {
+   "Registrar": "KFin Technologies Limited",
+   "LeadManagers": [
+    "Marwadi Chandarana Intermediaries Brokers Pvt Ltd",
+    "SMC Capitals Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 0,
+   "MaxRetailLots": 0,
+   "FreshCr": 0,
+   "OFS": 0,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 1497.33,
+     "profitCr": 16.01,
+     "assetsCr": 483.5
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 1636.06,
+     "profitCr": 14.29,
+     "assetsCr": 615.82
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 2211.26,
+     "profitCr": 45.16,
+     "assetsCr": 853.41
+    }
+   ]
+  },
+  "at": "2026-12-12T16:44:20.164826505Z"
+ },
  "veritas-finance": {
   "detail": {
    "Registrar": "KFin Technologies Limited",
@@ -928,6 +964,6 @@
     }
    ]
   },
-  "at": "2026-12-10T19:51:13.844597+05:30"
+  "at": "2026-12-12T16:44:42.408541859Z"
  }
 }
