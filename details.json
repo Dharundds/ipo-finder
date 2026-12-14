@@ -68,7 +68,42 @@
     }
    ]
   },
-  "at": "2026-12-12T16:44:23.374926011Z"
+  "at": "2026-12-14T06:15:57.865562866Z"
+ },
+ "apar-advertisers": {
+  "detail": {
+   "Registrar": "Bigshare Services Pvt Ltd",
+   "LeadManagers": [
+    "Pune E Stock Broking Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 18.74,
+   "OFS": 0,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 42.66,
+     "profitCr": 2.77,
+     "assetsCr": 20.8
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 52.66,
+     "profitCr": 3.67,
+     "assetsCr": 23.77
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 61.56,
+     "profitCr": 7.04,
+     "assetsCr": 32.27
+    }
+   ]
+  },
+  "at": "2026-12-14T06:16:01.306767688Z"
  },
  "appl-containers": {
   "detail": {
@@ -104,7 +139,7 @@
     }
    ]
   },
-  "at": "2026-12-11T07:15:59.309876348Z"
+  "at": "2026-12-14T06:15:47.460711381Z"
  },
  "atomberg-technologies": {
   "detail": {
@@ -142,6 +177,43 @@
    ]
   },
   "at": "2026-12-13T15:47:48.964489831Z"
+ },
+ "carlsberg-india": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "Citigroup Global Markets India Pvt Ltd",
+    "J.P. Morgan India Pvt Ltd",
+    "Kotak Mahindra Capital Company Ltd"
+   ],
+   "FaceValue": 1,
+   "MinLots": 0,
+   "MaxRetailLots": 0,
+   "FreshCr": 0,
+   "OFS": 0,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 8022.54,
+     "profitCr": 321.03,
+     "assetsCr": 2642.01
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 9018.15,
+     "profitCr": 437.94,
+     "assetsCr": 3232.49
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 8814.96,
+     "profitCr": 534.51,
+     "assetsCr": 3350.55
+    }
+   ]
+  },
+  "at": "2026-12-14T06:15:54.417063082Z"
  },
  "cloud-interiors": {
   "detail": {
@@ -469,7 +541,7 @@
     }
    ]
   },
-  "at": "2026-12-12T16:44:29.694125743Z"
+  "at": "2026-12-14T06:16:04.747260441Z"
  },
  "mother-agri-food": {
   "detail": {
@@ -504,7 +576,7 @@
     }
    ]
   },
-  "at": "2026-12-12T16:44:26.569188551Z"
+  "at": "2026-12-14T06:16:08.148297684Z"
  },
  "ndr-invit-trust-invit": {
   "detail": {
@@ -788,7 +860,7 @@
     }
    ]
   },
-  "at": "2026-12-11T07:15:57.233986728Z"
+  "at": "2026-12-14T06:15:43.97631966Z"
  },
  "tmc-transformers-india": {
   "detail": {
@@ -897,7 +969,7 @@
     }
    ]
   },
-  "at": "2026-12-12T16:44:20.164826505Z"
+  "at": "2026-12-14T06:15:50.966461545Z"
  },
  "veritas-finance": {
   "detail": {
