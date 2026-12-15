@@ -34,6 +34,42 @@
   },
   "at": "2026-12-13T15:48:07.808757295Z"
  },
+ "alps-digital-devices": {
+  "detail": {
+   "Registrar": "Cameo Corporate Services Ltd",
+   "LeadManagers": [
+    "Hem Securities Ltd",
+    "Indcap Advisors Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 56.75,
+   "OFS": 0,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 587.05,
+     "profitCr": 6.59,
+     "assetsCr": 74.42
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 684.93,
+     "profitCr": 7.77,
+     "assetsCr": 104.53
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 1160.76,
+     "profitCr": 16.53,
+     "assetsCr": 107.65
+    }
+   ]
+  },
+  "at": "2026-12-15T02:31:15.2298611Z"
+ },
  "anjali-labtech": {
   "detail": {
    "Registrar": "MUFG Intime India Pvt Ltd",
@@ -154,7 +190,7 @@
    "MaxRetailLots": 13,
    "FreshCr": 425,
    "OFS": 904.57,
-   "RetailPct": 10,
+   "RetailPct": 11.06,
    "Financials": [
     {
      "year": "FY24",
@@ -166,7 +202,7 @@
      "year": "FY25",
      "revenueCr": 1000.65,
      "profitCr": -117.41,
-     "assetsCr": 951.12
+     "assetsCr": 951.13
     },
     {
      "year": "FY26",
@@ -176,7 +212,7 @@
     }
    ]
   },
-  "at": "2026-12-13T15:47:48.964489831Z"
+  "at": "2026-12-15T02:31:02.883972403Z"
  },
  "carlsberg-india": {
   "detail": {
@@ -250,6 +286,35 @@
   },
   "at": "2026-12-12T16:44:36.045309795Z"
  },
+ "dasra-healthcare": {
+  "detail": {
+   "Registrar": "Bigshare Services Pvt Ltd",
+   "LeadManagers": [
+    "Mark Corporate Advisors Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 72.75,
+   "OFS": 0,
+   "RetailPct": 72.45,
+   "Financials": [
+    {
+     "year": "FY25",
+     "revenueCr": 51.13,
+     "profitCr": 11.29,
+     "assetsCr": 53.27
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 62.39,
+     "profitCr": 15.22,
+     "assetsCr": 56.52
+    }
+   ]
+  },
+  "at": "2026-12-15T02:31:08.410302717Z"
+ },
  "govindah-nutrition": {
   "detail": {
    "Registrar": "Bigshare Services Pvt Ltd",
@@ -283,7 +348,7 @@
     }
    ]
   },
-  "at": "2026-12-13T15:47:45.679666952Z"
+  "at": "2026-12-15T02:30:59.368320897Z"
  },
  "gujarat-victory-forging": {
   "detail": {
@@ -321,6 +386,41 @@
   },
   "at": "2026-12-12T16:44:32.898227922Z"
  },
+ "harit-industries": {
+  "detail": {
+   "Registrar": "Bigshare Services Pvt Ltd",
+   "LeadManagers": [
+    "Indorient Financial Services Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 70,
+   "OFS": 0,
+   "RetailPct": 74,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 119.09,
+     "profitCr": 7.35,
+     "assetsCr": 98.11
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 130.08,
+     "profitCr": 12.17,
+     "assetsCr": 102.63
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 140.8,
+     "profitCr": 14.1,
+     "assetsCr": 157.58
+    }
+   ]
+  },
+  "at": "2026-12-15T02:31:25.422851149Z"
+ },
  "hotel-polo-towers": {
   "detail": {
    "Registrar": "MUFG Intime India Pvt Ltd",
@@ -329,10 +429,10 @@
     "Motilal Oswal Investment Advisors Ltd"
    ],
    "FaceValue": 2,
-   "MinLots": 0,
-   "MaxRetailLots": 0,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
    "FreshCr": 250,
-   "OFS": 0,
+   "OFS": 168,
    "RetailPct": 35,
    "Financials": [
     {
@@ -355,7 +455,7 @@
     }
    ]
   },
-  "at": "2026-12-13T15:47:52.12349916Z"
+  "at": "2026-12-15T02:31:22.008973332Z"
  },
  "incred-holdings": {
   "detail": {
@@ -469,7 +569,7 @@
     }
    ]
   },
-  "at": "2026-12-13T15:47:36.226299107Z"
+  "at": "2026-12-15T02:31:31.553119394Z"
  },
  "mehta-hitech": {
   "detail": {
@@ -505,6 +605,41 @@
    ]
   },
   "at": "2026-12-13T15:48:10.970275518Z"
+ },
+ "meta-tech-ventures": {
+  "detail": {
+   "Registrar": "KFin Technologies Limited",
+   "LeadManagers": [
+    "Finshore Management Services Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 12.95,
+   "OFS": 3.23,
+   "RetailPct": 50.04,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 5.65,
+     "profitCr": 0.1,
+     "assetsCr": 6
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 10.35,
+     "profitCr": 1.24,
+     "assetsCr": 7.54
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 15.1,
+     "profitCr": 4.16,
+     "assetsCr": 12.76
+    }
+   ]
+  },
+  "at": "2026-12-15T02:31:11.848328504Z"
  },
  "milestone-gears": {
   "detail": {
@@ -607,7 +742,7 @@
     }
    ]
   },
-  "at": "2026-12-13T15:47:55.231492754Z"
+  "at": "2026-12-15T02:31:28.063217182Z"
  },
  "oyo": {
   "detail": {
@@ -649,7 +784,42 @@
     }
    ]
   },
-  "at": "2026-12-13T15:47:42.5222332Z"
+  "at": "2026-12-15T02:31:04.934702563Z"
+ },
+ "paptech-corp": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "Aryaman Financial Services Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 39.96,
+   "OFS": 0,
+   "RetailPct": 45,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 72.33,
+     "profitCr": 0.82,
+     "assetsCr": 21.32
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 147.62,
+     "profitCr": 3.49,
+     "assetsCr": 61.95
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 209.53,
+     "profitCr": 7.12,
+     "assetsCr": 100.07
+    }
+   ]
+  },
+  "at": "2026-12-15T02:31:18.619323938Z"
  },
  "shree-balajee-tapes-packaging": {
   "detail": {
@@ -797,7 +967,7 @@
    "FaceValue": 5,
    "MinLots": 1,
    "MaxRetailLots": 13,
-   "FreshCr": 750.42,
+   "FreshCr": 750,
    "OFS": 668.39,
    "RetailPct": 35,
    "Financials": [
@@ -821,7 +991,7 @@
     }
    ]
   },
-  "at": "2026-12-13T15:47:39.36660497Z"
+  "at": "2026-12-15T02:31:34.964304686Z"
  },
  "svatantra-microfin": {
   "detail": {
