@@ -496,7 +496,7 @@
     }
    ]
   },
-  "at": "2026-12-15T02:31:22.008973332Z"
+  "at": "2026-12-16T21:53:37.194621947Z"
  },
  "incred-holdings": {
   "detail": {
@@ -895,7 +895,7 @@
     }
    ]
   },
-  "at": "2026-12-15T02:31:04.934702563Z"
+  "at": "2026-12-16T21:53:44.145589299Z"
  },
  "paptech-corp": {
   "detail": {
@@ -931,6 +931,44 @@
    ]
   },
   "at": "2026-12-16T13:20:51.348283253Z"
+ },
+ "sagar-defence-engineering": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "IIFL Capital Services Ltd",
+    "JM Financial Ltd",
+    "Kotak Mahindra Capital Company Ltd",
+    "Ubs Securities India Pvt Ltd"
+   ],
+   "FaceValue": 2,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 1200,
+   "OFS": 2212,
+   "RetailPct": 10,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 40.09,
+     "profitCr": -6.26,
+     "assetsCr": 76.23
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 119.01,
+     "profitCr": 30.86,
+     "assetsCr": 351.6
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 264.95,
+     "profitCr": 87.9,
+     "assetsCr": 619.56
+    }
+   ]
+  },
+  "at": "2026-12-16T21:53:40.678623066Z"
  },
  "shree-balajee-tapes-packaging": {
   "detail": {
