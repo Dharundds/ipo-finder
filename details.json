@@ -68,7 +68,7 @@
     }
    ]
   },
-  "at": "2026-12-15T02:31:15.2298611Z"
+  "at": "2026-12-16T13:20:54.550596509Z"
  },
  "anjali-labtech": {
   "detail": {
@@ -212,7 +212,7 @@
     }
    ]
   },
-  "at": "2026-12-15T02:31:02.883972403Z"
+  "at": "2026-12-16T13:21:18.826072399Z"
  },
  "carlsberg-india": {
   "detail": {
@@ -300,6 +300,12 @@
    "RetailPct": 72.45,
    "Financials": [
     {
+     "year": "FY24",
+     "revenueCr": 0,
+     "profitCr": 0,
+     "assetsCr": 0.05
+    },
+    {
      "year": "FY25",
      "revenueCr": 51.13,
      "profitCr": 11.29,
@@ -313,7 +319,42 @@
     }
    ]
   },
-  "at": "2026-12-15T02:31:08.410302717Z"
+  "at": "2026-12-16T13:20:45.079499966Z"
+ },
+ "ecofuel-systems-india": {
+  "detail": {
+   "Registrar": "Skyline Financial Services Pvt.Ltd.",
+   "LeadManagers": [
+    "Arihant Capital Markets Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 64.83,
+   "OFS": 0,
+   "RetailPct": 63.99,
+   "Financials": [
+    {
+     "year": "FY22",
+     "revenueCr": 166.46,
+     "profitCr": 7.26,
+     "assetsCr": 72.27
+    },
+    {
+     "year": "FY23",
+     "revenueCr": 47.98,
+     "profitCr": 1.76,
+     "assetsCr": 77.43
+    },
+    {
+     "year": "FY24",
+     "revenueCr": 76.3,
+     "profitCr": 7.6,
+     "assetsCr": 91.41
+    }
+   ]
+  },
+  "at": "2026-12-16T13:21:07.345603224Z"
  },
  "govindah-nutrition": {
   "detail": {
@@ -348,7 +389,7 @@
     }
    ]
   },
-  "at": "2026-12-15T02:30:59.368320897Z"
+  "at": "2026-12-16T13:21:15.635870416Z"
  },
  "gujarat-victory-forging": {
   "detail": {
@@ -419,7 +460,7 @@
     }
    ]
   },
-  "at": "2026-12-15T02:31:25.422851149Z"
+  "at": "2026-12-16T13:20:57.76038499Z"
  },
  "hotel-polo-towers": {
   "detail": {
@@ -534,6 +575,41 @@
   },
   "at": "2026-12-10T19:51:21.479779+05:30"
  },
+ "krishna-buildspace": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "Mefcom Capital Markets Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 0,
+   "MaxRetailLots": 0,
+   "FreshCr": 0,
+   "OFS": 0,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 172.76,
+     "profitCr": 11.3,
+     "assetsCr": 125.59
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 184.53,
+     "profitCr": 15.1,
+     "assetsCr": 149.04
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 256.9,
+     "profitCr": 25.08,
+     "assetsCr": 227.49
+    }
+   ]
+  },
+  "at": "2026-12-16T13:21:13.574734686Z"
+ },
  "lalbaba-engineering": {
   "detail": {
    "Registrar": "MUFG Intime India Pvt Ltd",
@@ -639,7 +715,7 @@
     }
    ]
   },
-  "at": "2026-12-15T02:31:11.848328504Z"
+  "at": "2026-12-16T13:20:48.223121191Z"
  },
  "milestone-gears": {
   "detail": {
@@ -742,7 +818,42 @@
     }
    ]
   },
-  "at": "2026-12-15T02:31:28.063217182Z"
+  "at": "2026-12-16T13:21:00.961780915Z"
+ },
+ "neptune-holidays": {
+  "detail": {
+   "Registrar": "Bigshare Services Pvt Ltd",
+   "LeadManagers": [
+    "Smart Horizon Capital Advisors Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 26.68,
+   "OFS": 6.5,
+   "RetailPct": 73.96,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 110.36,
+     "profitCr": 8.11,
+     "assetsCr": 63.76
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 129.7,
+     "profitCr": 6.14,
+     "assetsCr": 68.62
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 121.21,
+     "profitCr": 0.97,
+     "assetsCr": 68.09
+    }
+   ]
+  },
+  "at": "2026-12-16T13:21:04.102465844Z"
  },
  "oyo": {
   "detail": {
@@ -819,7 +930,7 @@
     }
    ]
   },
-  "at": "2026-12-15T02:31:18.619323938Z"
+  "at": "2026-12-16T13:20:51.348283253Z"
  },
  "shree-balajee-tapes-packaging": {
   "detail": {
@@ -992,6 +1103,41 @@
    ]
   },
   "at": "2026-12-15T02:31:34.964304686Z"
+ },
+ "supreet-chemicals": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "IIFL Capital Services Ltd"
+   ],
+   "FaceValue": 2,
+   "MinLots": 0,
+   "MaxRetailLots": 0,
+   "FreshCr": 400,
+   "OFS": 0,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 243.27,
+     "profitCr": 25.59,
+     "assetsCr": 338.76
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 369.15,
+     "profitCr": 51.92,
+     "assetsCr": 519.15
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 416.3,
+     "profitCr": 58.22,
+     "assetsCr": 573.34
+    }
+   ]
+  },
+  "at": "2026-12-16T13:21:10.456702347Z"
  },
  "svatantra-microfin": {
   "detail": {
