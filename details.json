@@ -68,7 +68,7 @@
     }
    ]
   },
-  "at": "2026-12-16T13:20:54.550596509Z"
+  "at": "2026-12-17T15:19:28.17898307Z"
  },
  "anjali-labtech": {
   "detail": {
@@ -212,7 +212,7 @@
     }
    ]
   },
-  "at": "2026-12-16T13:21:18.826072399Z"
+  "at": "2026-12-17T15:19:32.49510704Z"
  },
  "carlsberg-india": {
   "detail": {
@@ -319,7 +319,7 @@
     }
    ]
   },
-  "at": "2026-12-16T13:20:45.079499966Z"
+  "at": "2026-12-17T15:19:21.948212834Z"
  },
  "ecofuel-systems-india": {
   "detail": {
@@ -335,26 +335,20 @@
    "RetailPct": 63.99,
    "Financials": [
     {
-     "year": "FY22",
-     "revenueCr": 166.46,
-     "profitCr": 7.26,
-     "assetsCr": 72.27
-    },
-    {
-     "year": "FY23",
-     "revenueCr": 47.98,
-     "profitCr": 1.76,
-     "assetsCr": 77.43
-    },
-    {
      "year": "FY24",
      "revenueCr": 76.3,
-     "profitCr": 7.6,
-     "assetsCr": 91.41
+     "profitCr": 7.36,
+     "assetsCr": 91.17
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 95.81,
+     "profitCr": 12.36,
+     "assetsCr": 127.41
     }
    ]
   },
-  "at": "2026-12-16T13:21:07.345603224Z"
+  "at": "2026-12-17T15:19:05.217643592Z"
  },
  "govindah-nutrition": {
   "detail": {
@@ -389,7 +383,7 @@
     }
    ]
   },
-  "at": "2026-12-16T13:21:15.635870416Z"
+  "at": "2026-12-17T15:19:30.452488119Z"
  },
  "gujarat-victory-forging": {
   "detail": {
@@ -438,7 +432,7 @@
    "MaxRetailLots": 2,
    "FreshCr": 70,
    "OFS": 0,
-   "RetailPct": 74,
+   "RetailPct": 74.03,
    "Financials": [
     {
      "year": "FY24",
@@ -460,7 +454,7 @@
     }
    ]
   },
-  "at": "2026-12-16T13:20:57.76038499Z"
+  "at": "2026-12-17T15:19:02.050133451Z"
  },
  "hotel-polo-towers": {
   "detail": {
@@ -582,10 +576,10 @@
     "Mefcom Capital Markets Ltd"
    ],
    "FaceValue": 10,
-   "MinLots": 0,
-   "MaxRetailLots": 0,
-   "FreshCr": 0,
-   "OFS": 0,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 122.4,
+   "OFS": 12.24,
    "RetailPct": 35,
    "Financials": [
     {
@@ -608,7 +602,7 @@
     }
    ]
   },
-  "at": "2026-12-16T13:21:13.574734686Z"
+  "at": "2026-12-17T15:19:12.50220349Z"
  },
  "lalbaba-engineering": {
   "detail": {
@@ -715,7 +709,7 @@
     }
    ]
   },
-  "at": "2026-12-16T13:20:48.223121191Z"
+  "at": "2026-12-17T15:19:18.810410912Z"
  },
  "milestone-gears": {
   "detail": {
@@ -853,7 +847,7 @@
     }
    ]
   },
-  "at": "2026-12-16T13:21:04.102465844Z"
+  "at": "2026-12-17T15:19:09.379208796Z"
  },
  "oyo": {
   "detail": {
@@ -930,7 +924,7 @@
     }
    ]
   },
-  "at": "2026-12-16T13:20:51.348283253Z"
+  "at": "2026-12-17T15:19:25.06979703Z"
  },
  "sagar-defence-engineering": {
   "detail": {
@@ -1114,8 +1108,8 @@
     "IIFL Capital Services Ltd"
    ],
    "FaceValue": 2,
-   "MinLots": 0,
-   "MaxRetailLots": 0,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
    "FreshCr": 400,
    "OFS": 0,
    "RetailPct": 35,
@@ -1140,7 +1134,7 @@
     }
    ]
   },
-  "at": "2026-12-16T13:21:10.456702347Z"
+  "at": "2026-12-17T15:19:15.657659537Z"
  },
  "svatantra-microfin": {
   "detail": {
