@@ -175,7 +175,7 @@
     }
    ]
   },
-  "at": "2026-12-15T22:00:54.322051548Z"
+  "at": "2026-12-17T08:15:52.848845449Z"
  },
  "atomberg-technologies": {
   "detail": {
@@ -249,7 +249,7 @@
     }
    ]
   },
-  "at": "2026-12-15T22:00:59.898945867Z"
+  "at": "2026-12-17T08:15:47.330018715Z"
  },
  "cloud-interiors": {
   "detail": {
@@ -970,41 +970,6 @@
   },
   "at": "2026-12-16T21:53:40.678623066Z"
  },
- "shree-balajee-tapes-packaging": {
-  "detail": {
-   "Registrar": "MAS Services Ltd",
-   "LeadManagers": [
-    "Credora Partners Pvt Ltd"
-   ],
-   "FaceValue": 10,
-   "MinLots": 2,
-   "MaxRetailLots": 2,
-   "FreshCr": 16.54,
-   "OFS": 0,
-   "RetailPct": 50,
-   "Financials": [
-    {
-     "year": "FY24",
-     "revenueCr": 8.29,
-     "profitCr": 0.79,
-     "assetsCr": 7.83
-    },
-    {
-     "year": "FY25",
-     "revenueCr": 11.62,
-     "profitCr": 1.29,
-     "assetsCr": 8.22
-    },
-    {
-     "year": "FY26",
-     "revenueCr": 14.17,
-     "profitCr": 2.8,
-     "assetsCr": 13.68
-    }
-   ]
-  },
-  "at": "2026-12-10T19:51:23.820991+05:30"
- },
  "shreyas-fabtech": {
   "detail": {
    "Registrar": "MUFG Intime India Pvt Ltd",
@@ -1073,7 +1038,7 @@
     }
    ]
   },
-  "at": "2026-12-15T22:00:49.107158938Z"
+  "at": "2026-12-17T08:15:41.183780379Z"
  },
  "sobo-films-holdings": {
   "detail": {
@@ -1214,7 +1179,7 @@
     }
    ]
   },
-  "at": "2026-12-15T22:00:51.187397499Z"
+  "at": "2026-12-17T08:15:44.225810932Z"
  },
  "tmc-transformers-india": {
   "detail": {
@@ -1285,7 +1250,7 @@
     }
    ]
   },
-  "at": "2026-12-15T22:01:09.043415086Z"
+  "at": "2026-12-17T08:15:54.907676708Z"
  },
  "travelstack-tech": {
   "detail": {
@@ -1358,7 +1323,7 @@
     }
    ]
   },
-  "at": "2026-12-15T22:00:56.795784553Z"
+  "at": "2026-12-17T08:15:50.407355766Z"
  },
  "veritas-finance": {
   "detail": {
