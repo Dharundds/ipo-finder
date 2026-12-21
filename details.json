@@ -68,7 +68,7 @@
     }
    ]
   },
-  "at": "2026-12-20T07:49:16.138800639Z"
+  "at": "2026-12-21T08:40:42.296771678Z"
  },
  "anjali-labtech": {
   "detail": {
@@ -104,7 +104,7 @@
     }
    ]
   },
-  "at": "2026-12-20T07:48:50.161069924Z"
+  "at": "2026-12-21T08:40:19.706749949Z"
  },
  "apar-advertisers": {
   "detail": {
@@ -139,7 +139,7 @@
     }
    ]
   },
-  "at": "2026-12-20T07:48:43.709881943Z"
+  "at": "2026-12-21T08:40:14.527184315Z"
  },
  "appl-containers": {
   "detail": {
@@ -319,7 +319,7 @@
     }
    ]
   },
-  "at": "2026-12-20T07:49:09.595717313Z"
+  "at": "2026-12-21T08:40:36.129361029Z"
  },
  "ecofuel-systems-india": {
   "detail": {
@@ -354,7 +354,7 @@
     }
    ]
   },
-  "at": "2026-12-20T07:48:53.421669509Z"
+  "at": "2026-12-21T08:40:25.859971278Z"
  },
  "govindah-nutrition": {
   "detail": {
@@ -460,7 +460,7 @@
     }
    ]
   },
-  "at": "2026-12-20T07:48:40.421638632Z"
+  "at": "2026-12-21T08:40:12.499490177Z"
  },
  "hotel-polo-towers": {
   "detail": {
@@ -537,44 +537,6 @@
   },
   "at": "2026-12-13T15:47:58.392444656Z"
  },
- "integris-medtech": {
-  "detail": {
-   "Registrar": "KFin Technologies Limited",
-   "LeadManagers": [
-    "Axis Capital Ltd",
-    "Citigroup Global Markets India Pvt Ltd",
-    "ICICI Securities Ltd",
-    "Iifl Securities Ltd"
-   ],
-   "FaceValue": 1,
-   "MinLots": 1,
-   "MaxRetailLots": 13,
-   "FreshCr": 600,
-   "OFS": 512.6,
-   "RetailPct": 10,
-   "Financials": [
-    {
-     "year": "FY24",
-     "revenueCr": 1582.26,
-     "profitCr": -4.88,
-     "assetsCr": 2989.2
-    },
-    {
-     "year": "FY25",
-     "revenueCr": 1959.58,
-     "profitCr": 70.68,
-     "assetsCr": 3641.34
-    },
-    {
-     "year": "FY26",
-     "revenueCr": 2656.76,
-     "profitCr": 291.65,
-     "assetsCr": 4196.89
-    }
-   ]
-  },
-  "at": "2026-12-10T19:51:21.479779+05:30"
- },
  "krishna-buildspace": {
   "detail": {
    "Registrar": "MUFG Intime India Pvt Ltd",
@@ -608,7 +570,7 @@
     }
    ]
   },
-  "at": "2026-12-20T07:48:59.94283891Z"
+  "at": "2026-12-21T08:40:27.887184443Z"
  },
  "lalbaba-engineering": {
   "detail": {
@@ -715,7 +677,7 @@
     }
    ]
   },
-  "at": "2026-12-20T07:49:06.422044668Z"
+  "at": "2026-12-21T08:40:32.977112024Z"
  },
  "milestone-gears": {
   "detail": {
@@ -818,7 +780,7 @@
     }
    ]
   },
-  "at": "2026-12-20T07:48:46.901219294Z"
+  "at": "2026-12-21T08:40:17.649258418Z"
  },
  "neptune-holidays": {
   "detail": {
@@ -853,7 +815,7 @@
     }
    ]
   },
-  "at": "2026-12-20T07:48:56.619824851Z"
+  "at": "2026-12-21T08:40:22.777209321Z"
  },
  "oyo": {
   "detail": {
@@ -930,7 +892,7 @@
     }
    ]
   },
-  "at": "2026-12-20T07:49:12.941736901Z"
+  "at": "2026-12-21T08:40:39.221910144Z"
  },
  "sagar-defence-engineering": {
   "detail": {
@@ -1140,7 +1102,7 @@
     }
    ]
   },
-  "at": "2026-12-20T07:49:03.130089949Z"
+  "at": "2026-12-21T08:40:29.935136378Z"
  },
  "svatantra-microfin": {
   "detail": {
