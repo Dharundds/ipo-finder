@@ -1143,42 +1143,6 @@
   },
   "at": "2026-12-20T18:44:50.108098464Z"
  },
- "tmc-transformers-india": {
-  "detail": {
-   "Registrar": "MUFG Intime India Pvt Ltd",
-   "LeadManagers": [
-    "Anand Rathi Advisors Ltd",
-    "Intensive Fiscal Services Pvt Ltd"
-   ],
-   "FaceValue": 10,
-   "MinLots": 1,
-   "MaxRetailLots": 13,
-   "FreshCr": 549.79,
-   "OFS": 0,
-   "RetailPct": 10,
-   "Financials": [
-    {
-     "year": "FY24",
-     "revenueCr": 248,
-     "profitCr": 15.1,
-     "assetsCr": 94.52
-    },
-    {
-     "year": "FY25",
-     "revenueCr": 273.16,
-     "profitCr": 46.65,
-     "assetsCr": 172.12
-    },
-    {
-     "year": "FY26",
-     "revenueCr": 419.65,
-     "profitCr": 95.71,
-     "assetsCr": 395.2
-    }
-   ]
-  },
-  "at": "2026-12-10T19:51:18.98275+05:30"
- },
  "transline-technologies": {
   "detail": {
    "Registrar": "Bigshare Services Pvt Ltd",
@@ -1213,43 +1177,6 @@
    ]
   },
   "at": "2026-12-20T18:44:43.364251844Z"
- },
- "travelstack-tech": {
-  "detail": {
-   "Registrar": "MUFG Intime India Pvt Ltd",
-   "LeadManagers": [
-    "IIFL Capital Services Ltd",
-    "Motilal Oswal Investment Advisors Ltd",
-    "Nuvama Wealth Management Ltd"
-   ],
-   "FaceValue": 1,
-   "MinLots": 1,
-   "MaxRetailLots": 13,
-   "FreshCr": 200,
-   "OFS": 462.65,
-   "RetailPct": 10,
-   "Financials": [
-    {
-     "year": "FY24",
-     "revenueCr": 559.08,
-     "profitCr": -114.07,
-     "assetsCr": 199.09
-    },
-    {
-     "year": "FY25",
-     "revenueCr": 725.22,
-     "profitCr": -6.27,
-     "assetsCr": 220.79
-    },
-    {
-     "year": "FY26",
-     "revenueCr": 975.07,
-     "profitCr": 43.16,
-     "assetsCr": 322.23
-    }
-   ]
-  },
-  "at": "2026-12-10T19:51:26.384227+05:30"
  },
  "ujin-pharma": {
   "detail": {
