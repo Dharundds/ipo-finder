@@ -251,41 +251,6 @@
   },
   "at": "2026-12-20T18:44:33.270284371Z"
  },
- "cloud-interiors": {
-  "detail": {
-   "Registrar": "Bigshare Services Pvt Ltd",
-   "LeadManagers": [
-    "Axis Capital Ltd"
-   ],
-   "FaceValue": 5,
-   "MinLots": 2,
-   "MaxRetailLots": 2,
-   "FreshCr": 36.43,
-   "OFS": 6.6,
-   "RetailPct": 74.01,
-   "Financials": [
-    {
-     "year": "FY24",
-     "revenueCr": 28.28,
-     "profitCr": 10.88,
-     "assetsCr": 21.21
-    },
-    {
-     "year": "FY25",
-     "revenueCr": 33,
-     "profitCr": 33.02,
-     "assetsCr": 31.38
-    },
-    {
-     "year": "FY26",
-     "revenueCr": 51.19,
-     "profitCr": 8.49,
-     "assetsCr": 63.62
-    }
-   ]
-  },
-  "at": "2026-12-12T16:44:36.045309795Z"
- },
  "dasra-healthcare": {
   "detail": {
    "Registrar": "Bigshare Services Pvt Ltd",
