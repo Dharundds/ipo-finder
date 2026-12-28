@@ -70,6 +70,50 @@
   },
   "at": "2026-12-21T08:40:42.296771678Z"
  },
+ "altius-telecom-infrastructure-trust-invit": {
+  "detail": {
+   "Registrar": "KFin Technologies Limited",
+   "LeadManagers": [
+    "360 ONE WAM Ltd",
+    "Ambit Pvt Ltd",
+    "Axis Capital Ltd",
+    "Citigroup Global Markets India Pvt Ltd",
+    "Investec Capital Services (India) Pvt Ltd",
+    "Jefferies India Pvt Ltd",
+    "JM Financial Ltd",
+    "Kotak Mahindra Capital Company Ltd",
+    "SBI Capital Markets Ltd",
+    "NovaaOne Capital Pvt. Ltd."
+   ],
+   "FaceValue": 0,
+   "MinLots": 0,
+   "MaxRetailLots": 0,
+   "FreshCr": 0,
+   "OFS": 0,
+   "RetailPct": 0,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 13350.9,
+     "profitCr": 1119.2,
+     "assetsCr": 49658.5
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 19623.7,
+     "profitCr": 839.9,
+     "assetsCr": 74737.2
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 24426.1,
+     "profitCr": 1106.6,
+     "assetsCr": 73452.5
+    }
+   ]
+  },
+  "at": "2026-12-28T20:17:16.713330178Z"
+ },
  "anjali-labtech": {
   "detail": {
    "Registrar": "MUFG Intime India Pvt Ltd",
@@ -177,6 +221,44 @@
   },
   "at": "2026-12-20T18:44:39.988543226Z"
  },
+ "aragen-life-sciences": {
+  "detail": {
+   "Registrar": "KFin Technologies Limited",
+   "LeadManagers": [
+    "Axis Capital Ltd",
+    "Citigroup Global Markets India Pvt Ltd",
+    "Goldman Sachs (India) Securities Pvt Ltd",
+    "JM Financial Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 0,
+   "MaxRetailLots": 0,
+   "FreshCr": 800,
+   "OFS": 0,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 1674.68,
+     "profitCr": 160.1,
+     "assetsCr": 2397.78
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 1870.29,
+     "profitCr": 180.38,
+     "assetsCr": 3114.23
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 2225.59,
+     "profitCr": 257.64,
+     "assetsCr": 3325.47
+    }
+   ]
+  },
+  "at": "2026-12-28T20:17:08.25492513Z"
+ },
  "atomberg-technologies": {
   "detail": {
    "Registrar": "MUFG Intime India Pvt Ltd",
@@ -214,6 +296,43 @@
   },
   "at": "2026-12-17T15:19:32.49510704Z"
  },
+ "battery-smart": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "ICICI Securities Ltd",
+    "JM Financial Ltd",
+    "Ubs Securities India Pvt Ltd"
+   ],
+   "FaceValue": 2,
+   "MinLots": 0,
+   "MaxRetailLots": 0,
+   "FreshCr": 1500,
+   "OFS": 150,
+   "RetailPct": 10,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 170.22,
+     "profitCr": -143.62,
+     "assetsCr": 789.32
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 266.25,
+     "profitCr": -275.7,
+     "assetsCr": 1181.64
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 339.74,
+     "profitCr": -280.08,
+     "assetsCr": 1291.44
+    }
+   ]
+  },
+  "at": "2026-12-28T20:17:13.935443461Z"
+ },
  "carlsberg-india": {
   "detail": {
    "Registrar": "MUFG Intime India Pvt Ltd",
@@ -250,6 +369,41 @@
    ]
   },
   "at": "2026-12-20T18:44:33.270284371Z"
+ },
+ "conceptia-technologies": {
+  "detail": {
+   "Registrar": "Integrated Registry Management Services Pvt Ltd",
+   "LeadManagers": [
+    "GYR Capital Advisors Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 21.07,
+   "OFS": 0,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 68.8,
+     "profitCr": 3.13,
+     "assetsCr": 26.76
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 63.44,
+     "profitCr": 1.79,
+     "assetsCr": 35.46
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 92.34,
+     "profitCr": 6.03,
+     "assetsCr": 39.58
+    }
+   ]
+  },
+  "at": "2026-12-28T20:16:57.124911257Z"
  },
  "dasra-healthcare": {
   "detail": {
@@ -427,6 +581,47 @@
   },
   "at": "2026-12-21T08:40:12.499490177Z"
  },
+ "hindustan-coca-cola": {
+  "detail": {
+   "Registrar": "KFin Technologies Limited",
+   "LeadManagers": [
+    "Axis Capital Ltd",
+    "Citigroup Global Markets India Pvt Ltd",
+    "Goldman Sachs (India) Securities Pvt Ltd",
+    "IIFL Capital Services Ltd",
+    "J.P. Morgan India Pvt Ltd",
+    "Kotak Mahindra Capital Company Ltd",
+    "Morgan Stanley India Company Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 0,
+   "MaxRetailLots": 0,
+   "FreshCr": 0,
+   "OFS": 0,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 14240.23,
+     "profitCr": 2812.1,
+     "assetsCr": 13471.01
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 12869.55,
+     "profitCr": 759.9,
+     "assetsCr": 14733.3
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 11663.24,
+     "profitCr": 1165.05,
+     "assetsCr": 15637.09
+    }
+   ]
+  },
+  "at": "2026-12-28T20:17:11.171324223Z"
+ },
  "hotel-polo-towers": {
   "detail": {
    "Registrar": "MUFG Intime India Pvt Ltd",
@@ -573,6 +768,41 @@
    ]
   },
   "at": "2026-12-15T02:31:31.553119394Z"
+ },
+ "maharaja-polyfab": {
+  "detail": {
+   "Registrar": "Purva Sharegistry India Pvt Ltd",
+   "LeadManagers": [
+    "Smart Horizon Capital Advisors Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 38.06,
+   "OFS": 9.41,
+   "RetailPct": 50,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 18.6,
+     "profitCr": 0.82,
+     "assetsCr": 22.78
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 23.56,
+     "profitCr": 2.87,
+     "assetsCr": 42.66
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 56.36,
+     "profitCr": 10.66,
+     "assetsCr": 62.37
+    }
+   ]
+  },
+  "at": "2026-12-28T20:17:22.325489288Z"
  },
  "mehta-hitech": {
   "detail": {
@@ -782,6 +1012,41 @@
   },
   "at": "2026-12-28T09:34:51.294207727Z"
  },
+ "oswal-cables": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "Pantomath Capital Advisors Pvt Ltd"
+   ],
+   "FaceValue": 5,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 300,
+   "OFS": 135,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 504.46,
+     "profitCr": 26.74,
+     "assetsCr": 304.73
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 638.9,
+     "profitCr": 29.77,
+     "assetsCr": 342.5
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 626.47,
+     "profitCr": 28.93,
+     "assetsCr": 571.66
+    }
+   ]
+  },
+  "at": "2026-12-28T20:16:59.902203739Z"
+ },
  "oyo": {
   "detail": {
    "Registrar": "MUFG Intime India Pvt Ltd",
@@ -931,6 +1196,41 @@
    ]
   },
   "at": "2026-12-12T16:44:39.238610588Z"
+ },
+ "shriram-food-industry": {
+  "detail": {
+   "Registrar": "MUFG Intime India Pvt Ltd",
+   "LeadManagers": [
+    "Choice Capital Advisors Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 1,
+   "MaxRetailLots": 13,
+   "FreshCr": 120.79,
+   "OFS": 29.64,
+   "RetailPct": 70,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 674.07,
+     "profitCr": 14.48,
+     "assetsCr": 161.55
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 1370.71,
+     "profitCr": 42.76,
+     "assetsCr": 410.88
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 1375.62,
+     "profitCr": 32.35,
+     "assetsCr": 637.25
+    }
+   ]
+  },
+  "at": "2026-12-28T20:17:02.687481333Z"
  },
  "sillverton-industries": {
   "detail": {
@@ -1143,6 +1443,41 @@
   },
   "at": "2026-12-28T09:34:37.090560012Z"
  },
+ "ue-press-tools": {
+  "detail": {
+   "Registrar": "Cameo Corporate Services Ltd",
+   "LeadManagers": [
+    "GYR Capital Advisors Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 0,
+   "MaxRetailLots": 0,
+   "FreshCr": 0,
+   "OFS": 0,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 118.69,
+     "profitCr": 4.38,
+     "assetsCr": 89.78
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 126.28,
+     "profitCr": 8.68,
+     "assetsCr": 116.86
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 165.75,
+     "profitCr": 11.23,
+     "assetsCr": 156.2
+    }
+   ]
+  },
+  "at": "2026-12-28T20:17:05.454099113Z"
+ },
  "ujin-pharma": {
   "detail": {
    "Registrar": "KFin Technologies Limited",
@@ -1178,6 +1513,41 @@
    ]
   },
   "at": "2026-12-20T18:44:36.624796233Z"
+ },
+ "utazzo-services": {
+  "detail": {
+   "Registrar": "MAS Services Ltd",
+   "LeadManagers": [
+    "Horizon Management Pvt Ltd"
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 17.49,
+   "OFS": 0,
+   "RetailPct": 50,
+   "Financials": [
+    {
+     "year": "FY24",
+     "revenueCr": 19.59,
+     "profitCr": 2.35,
+     "assetsCr": 7.36
+    },
+    {
+     "year": "FY25",
+     "revenueCr": 20.22,
+     "profitCr": 9.66,
+     "assetsCr": 8.68
+    },
+    {
+     "year": "FY26",
+     "revenueCr": 22.27,
+     "profitCr": 4.22,
+     "assetsCr": 14.26
+    }
+   ]
+  },
+  "at": "2026-12-28T20:17:19.556976245Z"
  },
  "veritas-finance": {
   "detail": {
