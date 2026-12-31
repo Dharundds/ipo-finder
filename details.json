@@ -1012,6 +1012,29 @@
   },
   "at": "2026-12-28T09:34:51.294207727Z"
  },
+ "nexa-defence": {
+  "detail": {
+   "Registrar": "Bigshare Services Pvt Ltd",
+   "LeadManagers": [
+    "Diggi Corporate Advisors Pvt. Ltd."
+   ],
+   "FaceValue": 10,
+   "MinLots": 2,
+   "MaxRetailLots": 2,
+   "FreshCr": 42.05,
+   "OFS": 0,
+   "RetailPct": 35,
+   "Financials": [
+    {
+     "year": "FY26",
+     "revenueCr": 21.81,
+     "profitCr": 2.21,
+     "assetsCr": 16.39
+    }
+   ]
+  },
+  "at": "2026-12-31T09:08:35.773286119Z"
+ },
  "oswal-cables": {
   "detail": {
    "Registrar": "MUFG Intime India Pvt Ltd",
@@ -1441,7 +1464,7 @@
     }
    ]
   },
-  "at": "2026-12-29T17:29:20.357907717Z"
+  "at": "2026-12-31T09:08:38.682185901Z"
  },
  "ue-press-tools": {
   "detail": {
@@ -1580,40 +1603,5 @@
    ]
   },
   "at": "2026-12-13T15:48:01.496146947Z"
- },
- "yogiraj-powertech": {
-  "detail": {
-   "Registrar": "Integrated Registry Management Services Pvt Ltd",
-   "LeadManagers": [
-    "Finshore Management Services Ltd"
-   ],
-   "FaceValue": 10,
-   "MinLots": 2,
-   "MaxRetailLots": 2,
-   "FreshCr": 52.73,
-   "OFS": 0,
-   "RetailPct": 50,
-   "Financials": [
-    {
-     "year": "FY24",
-     "revenueCr": 86.9,
-     "profitCr": 2.67,
-     "assetsCr": 86.59
-    },
-    {
-     "year": "FY25",
-     "revenueCr": 92.37,
-     "profitCr": 8.07,
-     "assetsCr": 90.39
-    },
-    {
-     "year": "FY26",
-     "revenueCr": 96.87,
-     "profitCr": 11.41,
-     "assetsCr": 132.33
-    }
-   ]
-  },
-  "at": "2026-12-12T16:44:42.408541859Z"
  }
 }
